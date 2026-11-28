@@ -6,6 +6,14 @@ No need to install Python. No coding required. Just copy, paste, and start using
 
 
 
+## Updated November 2026
+OpenAI shuts down the GPT-4o snapshots behind `gpt-4o` on January 14, 2027, so the code in the workbook now uses **gpt-6-luna**, the replacement OpenAI recommends.
+- `MODEL = "gpt-6-luna"`
+- gpt-6-luna is a reasoning model, so the `TEMPERATURE` setting is gone. `REASONING_EFFORT = "low"` keeps answers fast and cheap for short cell prompts. Raise it to `"medium"` or `"high"` for harder tasks.
+- The video still shows `gpt-4o` and `temperature`. If you copied that code into your own workbook, make the same two changes.
+
+
+
 ## 🎥 Video Tutorial (coming soon!)
 [![YouTube Video](https://img.youtube.com/vi/XXX/0.jpg)](https://youtu.be/XXX)
 
